@@ -4,7 +4,7 @@
 // Roep de autoloader aan.
 require '../vendor/autoload.php';
 
-// gebruik use om een afkorting van je class te maken
+// afkorting class
 use Project_calculator\classes\Calculator;
 
 $calc = new Calculator();
